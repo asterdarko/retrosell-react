@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Anbernic RG35XX",
+    "description": "Consola retro portátil con pantalla IPS de 3.5 pulgadas. Ideal para emular clásicos de PS1, GBA y SNES. Batería de larga duración y diseño nostálgico.",
+    "price": 85000,
+    "image": "/img/consola1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Réplica Game Boy Color",
+    "description": "Consola clon inspirada en la clásica portátil de 8 bits. Incluye cientos de juegos preinstalados, pantalla retroiluminada y un factor de forma inconfundible.",
+    "price": 45000,
+    "image": "/img/consola2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Consola R36S",
+    "description": "Potente consola portátil con sistema Linux de código abierto. Joysticks analógicos duales, soporta emulación de N64, PSP y Dreamcast con gran rendimiento.",
+    "price": 95000,
+    "image": "/img/consola3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Miyoo Mini Plus",
+    "description": "Consola ultracompacta con una excelente pantalla brillante y cruceta de alta precisión. Incluye conectividad Wi-Fi para sincronizar tus retroachievements.",
+    "price": 90000,
+    "image": "/img/consola4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Powkiddy RGB20S",
+    "description": "Consola con un llamativo diseño vertical y pantalla de 3.5 pulgadas. Interfaz colorida y rendimiento perfecto para revivir la época dorada de los 16 y 32 bits.",
+    "price": 78000,
+    "image": "/img/consola5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Data Frog SF2000",
+    "description": "La opción ideal de entrada con ergonomía de mando clásico. Pantalla IPS y soporte excelente para títulos de Arcade y sistemas de hasta 16 bits.",
+    "price": 35000,
+    "image": "/img/consola6.jpg"
+  },
+   {
+    "id": 7,
+    "name": "Pocket Flip 2",
+    "description": "Sólo para entusiastas que busquen el mayor rendimiento y calidad. Potencia Premium.",
+    "price": 135000,
+    "image": "/img/consola7.jpg"
+  }
+]
